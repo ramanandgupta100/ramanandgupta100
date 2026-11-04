@@ -60,8 +60,8 @@
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Ubuntu / Linux](https://img.shields.io/badge/Ubuntu%20/%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
+![Ubuntu / Linux](https://img.shields.io/badge/Ubuntu%20/%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 [![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/) <img src="./aws.png" width="80" alt="AWS" />
 
 
