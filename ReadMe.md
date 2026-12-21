@@ -29,10 +29,10 @@
 ![Memcached](https://img.shields.io/badge/Memcached-0099CC?style=for-the-badge&logo=memcached&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge&logo=maildotru&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-[![cURL](https://img.shields.io/badge/cURL-111827?style=for-the-badge&logo=curl&logoColor=white)](#)
+<!-- ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) -->
+<!-- [![cURL](https://img.shields.io/badge/cURL-111827?style=for-the-badge&logo=curl&logoColor=white)](#) -->
 
 ## Tests
 ![ESLint](https://img.shields.io/badge/eslint-%234B32C3.svg?style=for-the-badge&logo=eslint&logoColor=white)
