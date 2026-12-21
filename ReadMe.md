@@ -23,7 +23,8 @@
 
 ## Backend 
 <!--🏗️-->
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+<!-- ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) -->
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=%23323330)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Multer](https://img.shields.io/badge/Multer-FF6F00?style=for-the-badge)
 ![Memcached](https://img.shields.io/badge/Memcached-0099CC?style=for-the-badge&logo=memcached&logoColor=white)
