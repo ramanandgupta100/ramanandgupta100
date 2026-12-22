@@ -54,6 +54,7 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+[![Github Container Registry](https://img.shields.io/badge/GitHub%20Container%20Registry-0969DA?style=for-the-badge&logo=github&logoColor=white)]
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Ubuntu / Linux](https://img.shields.io/badge/Ubuntu%20/%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 [![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/) <img src="./aws.png" width="80" alt="AWS" />
