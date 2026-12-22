@@ -30,6 +30,7 @@
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge&logo=maildotru&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-0377CC?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 <!-- ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) -->
 <!-- [![cURL](https://img.shields.io/badge/cURL-111827?style=for-the-badge&logo=curl&logoColor=white)](#) -->
@@ -65,14 +66,6 @@
 
 #### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider
 
-
-## Search Engine 
-<!--🔎-->
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-0377CC?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-## Recommendation System
-<!--💡-->
-![](https://img.shields.io/badge/Elasticsearch-0377CC?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
 ## Machine Learning/AI 
 <!--🤖-->
