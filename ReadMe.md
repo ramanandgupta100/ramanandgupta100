@@ -68,6 +68,26 @@
 <!-- #### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider -->
 
 
+## White Hat Security
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoSize=30&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+![Hashcat](https://img.shields.io/badge/Hashcat-333333?style=for-the-badge&logo=hashcat&logoColor=white)
+![JADX](https://img.shields.io/badge/JADX-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-BA0C2F?style=for-the-badge&logo=ghidra&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-006400?style=for-the-badge)
+![SQLMap](https://img.shields.io/badge/SQLMap-D32F2F?style=for-the-badge)
+![Gobuster](https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge)
+<!-- ![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-1B5E20?style=for-the-badge) -->
+<!-- ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) -->
+<!-- ![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-8B0000?style=for-the-badge) -->
+
+<!-- ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white) -->
+
+
+
 ## Machine Learning/AI 
 <!--🤖-->
 ![Python](https://img.shields.io/badge/Python-28A745?style=for-the-badge&logo=python&logoColor=white)
