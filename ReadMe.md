@@ -65,7 +65,7 @@
 [![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)](#)
 
 
-#### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider
+<!-- #### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider -->
 
 
 ## Machine Learning/AI 
