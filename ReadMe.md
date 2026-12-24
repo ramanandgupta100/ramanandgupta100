@@ -68,7 +68,7 @@
 <!-- #### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider -->
 
 
-## White Hat Security
+## ⚪White Hat Security
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoSize=30&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
