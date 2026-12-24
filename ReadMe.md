@@ -67,6 +67,19 @@
 
 <!-- #### version control, package manager, ci cd, server manager, cdn, hosting & cloud provider -->
 
+## System Design
+
+![Vertical Scaling](https://img.shields.io/badge/Vertical_Scaling-3498DB?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Horizontal Scaling](https://img.shields.io/badge/Horizontal_Scaling-16A085?style=for-the-badge&logo=kubernetes&logoColor=white)
+![CDN](https://img.shields.io/badge/CDN-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Connection Pooling](https://img.shields.io/badge/Connection_Pooling-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Caching](https://img.shields.io/badge/Memcached-0768AE?style=for-the-badge&logo=databricks&logoColor=white)
+![Database Indexing](https://img.shields.io/badge/Database_Indexing-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Read Replicas](https://img.shields.io/badge/Read_Replicas-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pagination & Lazy Loading](https://img.shields.io/badge/Pagination_&_Lazy_Loading-6C5CE7?style=for-the-badge&logo=bookstack&logoColor=white)
+![Rate Limiting](https://img.shields.io/badge/Rate_Limiting-E34F26?style=for-the-badge&logo=nginx&logoColor=white)
+
+
 
 ## White Hat⚪ Security
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoSize=30&logoColor=white)
