@@ -106,19 +106,6 @@ Scaling Traffic to Nepal's 3 Crore People (30 Million)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white) -->
 
 
-
-## Machine Learning/AI 
-<!--🤖-->
-![Python](https://img.shields.io/badge/Python-28A745?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-<img src="https://miro.medium.com/1*gw2NcnIYpiBlFy4le3pF5w.png" width="100" alt="Matplotlib" />
-
-<!-- ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) -->
-
-<!-- ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) -->
-<!-- ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) -->
-
- 
 <!--🧩🧠-->
 ## Data Structures & Algorithms
 
@@ -137,12 +124,27 @@ Scaling Traffic to Nepal's 3 Crore People (30 Million)
 ![Dynamic Programming](https://img.shields.io/badge/Dynamic_Programming-DC2626?style=for-the-badge) -->
 
 
-## Web Scraping & Automation
+## Machine Learning/AI 
+<!--🤖-->
+![Python](https://img.shields.io/badge/Python-28A745?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<img src="https://miro.medium.com/1*gw2NcnIYpiBlFy4le3pF5w.png" width="100" alt="Matplotlib" />
+
+<!-- ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) -->
+
+<!-- ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) -->
+<!-- ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) -->
+
+
+## Web Scraping
 <!--🔄-->
 ![Python](https://img.shields.io/badge/Python-28A745?style=for-the-badge&logo=python&logoColor=white)
 ![Requests](https://img.shields.io/badge/Requests-3776AB?style=for-the-badge)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-59666C?style=for-the-badge)
 ![Automa](https://img.shields.io/badge/Automa-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
 <!-- ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) -->
 <!-- ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white) -->
 
