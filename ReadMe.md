@@ -85,27 +85,6 @@ Scaling Traffic to Nepal's 30 Million People
 ![Pagination](https://img.shields.io/badge/Pagination-9333EA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNyIgeT0iMiIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE2IiByeD0iMSIvPjxwYXRoIGQ9Ik0zIDZ2MTZoMTNNMTEgN2g2TTExIDEyaDYiLz48L3N2Zz4%3D)
 ![Message Queue](https://img.shields.io/badge/Message_Queue-DB2777?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iOCIgeT0iNiIgd2lkdGg9IjE1IiBoZWlnaHQ9IjEyIiByeD0iMSIvPjxwYXRoIGQ9Ik04IDdsNy41MDAgNkwyMyA3TTEgOGg0TTIgMTJoM00xIDE2aDQiLz48L3N2Zz4%3D)
 
-
-
-## White Hat⚪ Security
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoSize=30&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-333333?style=for-the-badge&logo=hashcat&logoColor=white)
-![JADX](https://img.shields.io/badge/JADX-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-BA0C2F?style=for-the-badge&logo=ghidra&logoColor=white)
-![Hydra](https://img.shields.io/badge/Hydra-006400?style=for-the-badge)
-![SQLMap](https://img.shields.io/badge/SQLMap-D32F2F?style=for-the-badge)
-![Gobuster](https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge)
-<!-- ![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-1B5E20?style=for-the-badge) -->
-<!-- ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) -->
-<!-- ![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-8B0000?style=for-the-badge) -->
-
-<!-- ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white) -->
-
-
 <!--🧩🧠-->
 ## Data Structures & Algorithms
 
